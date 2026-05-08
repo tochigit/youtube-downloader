@@ -1,0 +1,21 @@
+{
+  "name": "youtube-video-downloader",
+  "version": "1.0.0",
+  "description": "A web-based YouTube video downloader with dark red/black theme. Uses yt-dlp for format support.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "youtube",
+    "downloader",
+    "yt-dlp",
+    "video"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
